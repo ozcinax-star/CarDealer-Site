@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oto Galeri Simülasyonu - İndir</title>
+<meta name="description" content="İkinci el oto galerini kur: al, ekspertiz yap, pazarlık et, sat, büyü! Windows ve Android için ücretsiz indir.">
+<meta name="theme-color" content="#091430">
+<meta property="og:title" content="Oto Galeri Simülasyonu">
+<meta property="og:description" content="İkinci el oto galerini kur: al, ekspertiz yap, pazarlık et, sat, büyü!">
+<meta property="og:image" content="assets/banner.png">
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<style>
+:root{--bg:#091430;--card:#10284a;--gold:#f5b83d;--teal:#2fe0c0;--text:#fff;--muted:#b9c6de;--line:#1e3b66}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+a{color:var(--teal)}
+.wrap{max-width:860px;margin:0 auto;padding:20px 16px 32px}
+.top{display:flex;justify-content:flex-end}
+.lang{min-height:48px;min-width:56px;padding:0 16px;background:transparent;color:var(--text);border:2px solid var(--line);border-radius:12px;font:inherit;font-weight:700;cursor:pointer}
+.lang:hover,.lang:focus-visible{border-color:var(--teal);outline:none}
+header{text-align:center;padding:8px 0 20px}
+header img{width:112px;height:112px;border-radius:24px;box-shadow:0 6px 24px rgba(0,0,0,.45)}
+h1{margin:16px 0 8px;font-size:1.85rem;line-height:1.2;color:var(--gold)}
+.tag{margin:0 auto 14px;max-width:34em;font-size:1.1rem;color:var(--text)}
+.badge{display:inline-block;padding:4px 14px;border-radius:999px;background:rgba(47,224,192,.12);border:1px solid var(--teal);color:var(--teal);font-size:.9rem;font-weight:700}
+.banner{display:block;width:100%;height:auto;border-radius:16px;margin:8px 0 24px;border:1px solid var(--line)}
+.cards{display:grid;gap:16px}
+.card{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:20px}
+.card.hl{border-color:var(--gold);box-shadow:0 0 0 3px rgba(245,184,61,.18)}
+.card h2{margin:0 0 4px;font-size:1.3rem}
+.meta{margin:0 0 14px;color:var(--muted);font-size:.92rem}
+.btn{display:flex;align-items:center;justify-content:center;min-height:56px;padding:12px 20px;background:var(--gold);color:#091430;font-weight:800;font-size:1.1rem;text-decoration:none;border-radius:12px}
+.btn:hover,.btn:focus-visible{background:#ffc95c;outline:3px solid var(--teal);outline-offset:2px}
+.note{margin:14px 0 0;color:var(--muted);font-size:.95rem}
+ol.note{padding-left:1.3em}
+ol.note li{margin:2px 0}
+.all{text-align:center;margin:24px 0 0}
+.all a{display:inline-flex;align-items:center;min-height:48px;padding:0 12px}
+footer{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);text-align:center;color:var(--muted);font-size:.9rem}
+footer p{margin:4px 0}
+@media(min-width:700px){
+.cards{grid-template-columns:1fr 1fr}
+h1{font-size:2.3rem}
+.wrap{padding-top:28px}
+}
+</style>
+</head>
+<body>
+<div class="wrap" id="wrap">
+  <div class="top"><button class="lang" id="lang" type="button" aria-label="Language">EN</button></div>
+  <header>
+    <img src="assets/icon.png" alt="Oto Galeri Simülasyonu" width="112" height="112">
+    <h1 data-k="title">Oto Galeri Simülasyonu</h1>
+    <p class="tag" data-k="tag">İkinci el oto galerini kur: al, ekspertiz yap, pazarlık et, sat, büyü!</p>
+    <span class="badge" data-k="ver">Test sürümü 0.9</span>
+  </header>
+
+  <img class="banner" src="assets/banner.png" alt="Oto Galeri Simülasyonu oyun görseli" width="1024" height="500">
+
+  <main class="cards" id="cards">
+    <section class="card" id="win">
+      <h2>Windows</h2>
+      <p class="meta" data-k="winmeta">Windows PC için ZIP</p>
+      <a class="btn" href="https://github.com/ozcinax-star/CarDealer-Site/releases/latest/download/CarDealer-Windows.zip" data-k="windl">Windows için indir (.zip)</a>
+      <p class="note" data-k="winnote">ZIP'i açın, OtoGaleri.exe'yi çalıştırın. Windows "bilgisayarınızı korudu" derse: Ek bilgi → Yine de çalıştır.</p>
+    </section>
+
+    <section class="card" id="and">
+      <h2>Android</h2>
+      <p class="meta" data-k="andmeta">Android 7.0+ (API 24)</p>
+      <a class="btn" href="https://github.com/ozcinax-star/CarDealer-Site/releases/latest/download/CarDealer-Android.apk" data-k="anddl">Android için indir (.apk)</a>
+      <ol class="note">
+        <li data-k="a1">APK dosyasını indirin.</li>
+        <li data-k="a2">Dosyayı açın.</li>
+        <li data-k="a3">İstenirse "bilinmeyen kaynaklardan yükleme" iznini verin.</li>
+        <li data-k="a4">Yüklemeyi tamamlayın.</li>
+      </ol>
+    </section>
+  </main>
+
+  <p class="all"><a href="https://github.com/ozcinax-star/CarDealer-Site/releases" data-k="all">Tüm sürümler</a></p>
+
+  <footer>
+    <p data-k="free">Çevrimdışı, reklamsız, hesapsız. Türkçe + İngilizce.</p>
+    <p data-k="fic">Oyundaki marka ve model adları kurgusaldır. Gerçek para ve kumar içermez.</p>
+    <p>&copy; <span id="yr">2026</span> Oto Galeri Simülasyonu</p>
+  </footer>
+</div>
+<script>
+(function(){
+var en={
+title:"Car Dealer Simulator",
+tag:"Build your used-car dealership: buy, inspect, haggle, sell, grow!",
+ver:"Test build 0.9",
+winmeta:"ZIP for Windows PC",
+windl:"Download for Windows (.zip)",
+winnote:"Unzip it and run OtoGaleri.exe. If Windows says it “protected your PC”: More info → Run anyway.",
+andmeta:"Android 7.0+ (API 24)",
+anddl:"Download for Android (.apk)",
+a1:"Download the APK file.",
+a2:"Open it.",
+a3:"Allow “install from unknown sources” when asked.",
+a4:"Finish the installation.",
+all:"All versions",
+free:"Offline, no ads, no account. Turkish + English.",
+fic:"Brand and model names in the game are fictional. No real money or gambling."
+};
+var tr={},els=document.querySelectorAll("[data-k]"),i;
+for(i=0;i<els.length;i++)tr[els[i].getAttribute("data-k")]=els[i].textContent;
+var btn=document.getElementById("lang"),cur="tr";
+function set(l){
+cur=l;var d=l==="en"?en:tr;
+for(var j=0;j<els.length;j++)els[j].textContent=d[els[j].getAttribute("data-k")];
+document.documentElement.lang=l;
+document.title=l==="en"?"Car Dealer Simulator - Download":"Oto Galeri Simülasyonu - İndir";
+btn.textContent=l==="en"?"TR":"EN";
+}
+btn.addEventListener("click",function(){set(cur==="tr"?"en":"tr")});
+document.getElementById("yr").textContent=new Date().getFullYear();
+var ua=navigator.userAgent||"";
+if(/Android/i.test(ua)){
+var c=document.getElementById("cards"),a=document.getElementById("and");
+a.className+=" hl";c.insertBefore(a,c.firstChild);
+}else if(/Windows/i.test(ua)){
+document.getElementById("win").className+=" hl";
+}
+if(/^en/i.test(navigator.language||"")&&!/^tr/i.test(navigator.language))set("en");
+})();
+</script>
+</body>
+</html>
