@@ -55,7 +55,7 @@ h1{font-size:2.3rem}
     <img src="assets/icon.png" alt="Oto Galeri Simülasyonu" width="112" height="112">
     <h1 data-k="title">Oto Galeri Simülasyonu</h1>
     <p class="tag" data-k="tag">İkinci el oto galerini kur: al, ekspertiz yap, pazarlık et, sat, büyü!</p>
-    <span class="badge" data-k="ver">Test sürümü 0.9</span>
+    <span class="badge" data-k="ver">Test sürümü 0.10.1</span>
   </header>
 
   <img class="banner" src="assets/banner.png" alt="Oto Galeri Simülasyonu oyun görseli" width="1024" height="500">
@@ -94,7 +94,7 @@ h1{font-size:2.3rem}
 var en={
 title:"Car Dealer Simulator",
 tag:"Build your used-car dealership: buy, inspect, haggle, sell, grow!",
-ver:"Test build 0.9",
+ver:"Test build 0.10.1",
 winmeta:"ZIP for Windows PC",
 windl:"Download for Windows (.zip)",
 winnote:"Unzip it and run OtoGaleri.exe. If Windows says it “protected your PC”: More info → Run anyway.",
@@ -128,6 +128,12 @@ a.className+=" hl";c.insertBefore(a,c.firstChild);
 document.getElementById("win").className+=" hl";
 }
 if(/^en/i.test(navigator.language||"")&&!/^tr/i.test(navigator.language))set("en");
+// Sürüm etiketi: GitHub'daki en son (ön sürüm olmayan) yayından okunur; ağ yoksa sayfadaki değer kalır.
+fetch("https://api.github.com/repos/ozcinax-star/CarDealer-Site/releases/latest").then(function(r){return r.ok?r.json():null}).then(function(j){
+if(!j||!j.tag_name)return;var v=String(j.tag_name).replace(/^v/,"");
+tr.ver="Test sürümü "+v;en.ver="Test build "+v;
+var b=document.querySelector('[data-k="ver"]');if(b)b.textContent=cur==="en"?en.ver:tr.ver;
+}).catch(function(){});
 })();
 </script>
 </body>
